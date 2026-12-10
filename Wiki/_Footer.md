@@ -5,5 +5,5 @@
 ## 📄 License & Attribution
 - **Mod Name**: Vanilla Outsider: You Run Fast, Render That First
 - **Author & Creator**: **Dasik (Rifaditya)**
-- **License**: **GNU General Public License v3.0 (GPLv3)** — Open Source, Free Software
+- **License**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 - **Official Links**: [Modrinth](https://modrinth.com/mod/you-run-fast-render-that-first) | [GitHub Source Code](https://github.com/Rifaditya/Vanilla-Outsider-You-Run-Fast-Render-That-First) | [Issue Tracker](https://github.com/Rifaditya/Vanilla-Outsider-You-Run-Fast-Render-That-First/issues)

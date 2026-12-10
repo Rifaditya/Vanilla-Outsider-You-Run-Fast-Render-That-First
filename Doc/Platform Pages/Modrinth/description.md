@@ -1,7 +1,7 @@
 <p align="center">
     <a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&logo=fabric" alt="Requires Fabric API"></a>
     <img src="https://img.shields.io/badge/Language-Java_25-orange?style=for-the-badge&logo=java" alt="Java 25">
-    <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License">
+    <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL%20v1.0-blue?style=for-the-badge" alt="License DSRL v1.0"></a>
     <img src="https://img.shields.io/badge/Minecraft-26.1.2%20|%2026.2%20|%2026.3-brightgreen?style=for-the-badge" alt="Minecraft 26.x">
 </p>
 
@@ -118,7 +118,7 @@ If you enjoy the **Vanilla Outsider** collection, consider supporting the next u
 | :--- | :--- |
 | **Creator** | **Dasik** (Rifaditya) |
 | **Collection** | Vanilla Outsider |
-| **License** | GPLv3 |
+| **License** | [DSRL v1.0](https://rifaditya.github.io/DSRL/license.html) |
 
 ---
 
