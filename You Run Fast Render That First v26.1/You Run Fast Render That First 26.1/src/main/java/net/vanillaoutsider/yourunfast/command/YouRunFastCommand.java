@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.yourunfast.command;
 
 import com.mojang.brigadier.CommandDispatcher;

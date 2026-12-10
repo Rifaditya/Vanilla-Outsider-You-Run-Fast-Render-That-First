@@ -33,4 +33,4 @@ Inspired by velocity-based open-world streaming engines (like GTA V), this mod e
 
 ## License
 
-This project is licensed under the **GNU General Public License v3.0 (GPLv3)**.
+This project is licensed under the [**DSRL v1.0**](https://rifaditya.github.io/DSRL/license.html).
